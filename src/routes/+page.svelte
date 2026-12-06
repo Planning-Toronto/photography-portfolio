@@ -19,6 +19,8 @@ perhaps add a map
 */
 
 </script>
+
+
 <header>
   <h1>Join Me on My <br>Urban Exploration</h1>
 </header>
@@ -34,8 +36,6 @@ perhaps add a map
 <section class="trip-section taiwan-theme" style = "background-color: rgb(228, 213, 204); color: rgb(53, 68, 76);">
   <Taiwan />
 </section>
-
-
 
 <section class="trip-section barcelona-theme" style = "background-color: rgb(53, 68, 76); color: rgb(206, 210, 209);">
   <Barcelona />
@@ -62,6 +62,7 @@ perhaps add a map
 </section>
 
 <style>
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -92,34 +93,4 @@ header h1 {
   text-align: left;
 }
 
-.trip-section h1 {
-  font-size: clamp(2rem, 5vw, 3.0rem);
-  margin: 0 0 1rem 0;
-}
-
-
-.row {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.column {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  min-width: 0;
-}
-
-.column img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-@media (max-width: 768px) {
-  .row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 </style>
