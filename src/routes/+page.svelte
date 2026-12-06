@@ -1,5 +1,14 @@
 <script>
-
+    import Beijing from "./places/Beijing.svelte";
+    import Kyoto from "./places/Kyoto.svelte";
+    import Taiwan from "./places/Taiwan.svelte";
+    import Barcelona from "./places/Barcelona.svelte";
+    import SanFrancisco from "./places/San Francisco.svelte";
+    import Lisbon from "./places/Lisbon.svelte";
+    import HoChiMinh from "./places/Ho Chi Minh.svelte";
+    import HongKong from "./places/Hong Kong.svelte";
+    import Macau from "./places/Macau.svelte";
+   
 /*
 rgb(208, 185, 71)
 rgb(206, 210, 209)
@@ -14,165 +23,42 @@ perhaps add a map
   <h1>Join Me on My <br>Urban Exploration</h1>
 </header>
 
-<section class="trip-section beijing-theme">
-  <h1>Beijing - October 27 - November 5, 2026</h1>
-  <div id="Beijing" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
+<section class="trip-section beijing-theme" style = "background-color: rgb(208, 185, 71); color: rgb(53, 68, 76);">
+  <Beijing />
 </section>
 
-<section class="trip-section taiwan-theme">
-  <h1>Taiwan</h1>
-  <div id="Taiwan" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
+<section class="trip-section kyoto-theme" style = "background-color: rgb(206, 210, 209); color: rgb(53, 68, 76);">
+  <Kyoto />
 </section>
 
-<section class="trip-section kyoto-theme">
-  <h1>Kyoto November 6-10, 2026</h1>
-  <div id="Kyoto" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
-</section>
-<section class="trip-section barcelona-theme">
-  <h1>Barcelona - December 2023</h1>
-  <div id="Barcelona" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
+<section class="trip-section taiwan-theme" style = "background-color: rgb(228, 213, 204); color: rgb(53, 68, 76);">
+  <Taiwan />
 </section>
 
-<section class="trip-section lisbon-theme">
-  <h1>Lisbon - December 2023</h1>
-  <div id="Lisbon" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
+
+
+<section class="trip-section barcelona-theme" style = "background-color: rgb(53, 68, 76); color: rgb(206, 210, 209);">
+  <Barcelona />
 </section>
 
-<section class="trip-section sf-theme">
-  <h1>San Francisco </h1>
-  <div id="San Francisco" class="row">
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
-    </div>
-  </div>
+<section class="trip-section lisbon-theme" style = "background-color: rgb(208, 185, 71); color: rgb(0, 50, 104);">
+  <Lisbon />
+</section>
+
+<section class="trip-section sf-theme" style = "background-color: rgb(228, 213, 204); color: rgb(53, 68, 76);">
+  <SanFrancisco />
+</section>
+
+<section class="trip-section hcmc-theme" style = "background-color: rgb(208, 185, 71); color: rgb(53, 68, 76);">
+  <HoChiMinh />
+</section>
+
+<section class="trip-section hkg-theme" style = "background-color: rgb(208, 185, 71); color: rgb(53, 68, 76);">
+  <HongKong />
+</section>
+
+<section class="trip-section macau-theme" style = "background-color: rgb(208, 185, 71); color: rgb(53, 68, 76);">
+  <Macau />
 </section>
 
 <style>
@@ -211,35 +97,6 @@ header h1 {
   margin: 0 0 1rem 0;
 }
 
-.beijing-theme {
-  background-color: rgb(53, 68, 76);
-  color: rgb(206, 210, 209);
-}
-
-.kyoto-theme {
-  background-color: rgb(208, 185, 71);
-  color: rgb(53, 68, 76);
-}
-
-.taiwan-theme {
-  background-color: rgb(228, 213, 204);
-  color: rgb(53, 68, 76);
-}
-
-.barcelona-theme {
-  background-color: rgb(53, 68, 76);
-  color: rgb(206, 210, 209);
-}
-
-.lisbon-theme {
-  background-color: rgb(208, 185, 71);
-  color: rgb(0, 50, 104);
-}
-
-.sf-theme {
-  background-color: rgb(228, 213, 204);
-  color: rgb(53, 68, 76);
-}
 
 .row {
   display: grid;
