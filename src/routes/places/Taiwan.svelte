@@ -1,51 +1,50 @@
-<h1>Taiwan</h1>
-  <div id="Taiwan" class="row">
+<script>
+  import "../../lib/style.css";
+</script>
+
+<main>
+<h1>TAIWAN</h1>
+<div id="Taiwan" class="row">
     <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692600545_7e872c4e0a_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691194082_7b9b45c591_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308638_947e845334_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192472_fe0d683ba8_b.jpg" alt="" />
+      <img src="https://live.staticflickr.com/65535/55692932700_30909d6bd1_b.jpg" alt="DSC_7500"/>
+      <img src="https://live.staticflickr.com/65535/55692932660_eb78d7c3f3_b.jpg" alt="DSC_7486"/>
+      <img src="https://live.staticflickr.com/65535/55692525936_14a4f7fbc6_b.jpg" alt="DSC_7094"/>
+      <img src="https://live.staticflickr.com/65535/55692641033_ccb04d172b_b.jpg" alt="DSC_6974_01"/>
+      <img src="https://live.staticflickr.com/65535/55691525857_a65072bea4_b.jpg" alt="DSC_6931"/>
+      <img src="https://live.staticflickr.com/65535/55692704939_7b433e28bc_b.jpg" alt="DSC_4911_01"/>
+      <img src="https://live.staticflickr.com/65535/55692941695_3538d32c23_b.jpg" alt="DSC_4442"/>
+      <img src="https://live.staticflickr.com/65535/55692931360_14d6059837_b.jpg" alt="DSC_4410"/>
     </div>
     <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692190651_6ba1793d64_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308523_6e078224fd_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692308568_f6481ccb40_b.jpg" alt="" />
+
+      <img src="https://live.staticflickr.com/65535/55692526651_9955478995_b.jpg" alt="DSC_8420"/>
+      <img src="https://live.staticflickr.com/65535/55692933265_b3e4441589_b.jpg" alt="DSC_8178"/>
+      <img src="https://live.staticflickr.com/65535/55692706589_d377edd09f_b.jpg" alt="DSC_7995_01"/>
+      <img src="https://live.staticflickr.com/65535/55692705169_dd231519ff_b.jpg" alt="DSC_6407"/>
+      <img src="https://live.staticflickr.com/65535/55692705269_3f05ed08a3_b.jpg" alt="DSC_6456"/>
+      <img src="https://live.staticflickr.com/65535/55692931705_ee6da9f546_b.jpg" alt="DSC_5052"/>
     </div>
+
     <div class="column">
-      <img src="https://live.staticflickr.com/65535/55692373374_99bb8435a1_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192442_cf97e6cc41_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55691192452_e132a237ff_b.jpg" alt="" />
-    </div>
-    <div class="column">
-      <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="" />
-      <img src="https://live.staticflickr.com/65535/55692373064_ed484ed6db_b.jpg" alt="" />
+      <img src="https://live.staticflickr.com/65535/55692931260_74732942a1_b.jpg" alt="DSC_0020"/>
+      <img src="https://live.staticflickr.com/65535/55692934105_e330dbc43a_b.jpg" alt="DSC_9990"/>
+      <img src="https://live.staticflickr.com/65535/55692707614_d24373373f_b.jpg" alt="DSC_9921"/>
+      <img src="https://live.staticflickr.com/65535/55692527431_963c886e09_b.jpg" alt="DSC_9558"/>
+      <img src="https://live.staticflickr.com/65535/55691527007_a4d73b6fee_b.jpg" alt="DSC_8814"/>
+      
+      <img src="https://live.staticflickr.com/65535/55692932800_4cd468f06b_b.jpg" alt="DSC_7558_01"/>
+      <img src="https://live.staticflickr.com/65535/55692641403_7d2540d388_b.jpg" alt="DSC_7542"/>
+      
+      
+
     </div>
   </div>
+</main>
+<style>
 
-  <style>
-.row {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+main{
+  background-color: rgb(0, 69, 99); 
+  color: rgb(232,239,238);
 }
 
-.column {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  min-width: 0;
-}
-
-.column img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-@media (max-width: 768px) {
-  .row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 </style>

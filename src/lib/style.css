@@ -1,0 +1,37 @@
+main{
+  padding-left: 3vw; 
+  padding-right: 3vw;
+  padding-bottom: 2vw;
+  padding-top: 20px;
+  text-align: center;
+}
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  height: 100%; /* Ensures all columns stretch to the height of the tallest column */
+}
+.column img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.column img:last-child {
+  flex-grow: 1;       /* Stretches the final image to fill remaining bottom space */
+  object-fit: cover;  /* Crops slightly instead of distorting aspect ratio */
+}
+
+@media (max-width: 768px) {
+  .row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
