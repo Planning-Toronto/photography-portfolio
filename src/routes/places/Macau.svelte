@@ -1,9 +1,11 @@
 <script>
   import "../../lib/style.css";
+  import Panels from "../Panels.svelte";
 </script>
 
 <main>
 <h1>MACAU</h1>
+<Panels />
 <div id="Macau" class="row">
     <div class="column">
 

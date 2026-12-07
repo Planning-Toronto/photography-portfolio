@@ -12,6 +12,7 @@
 
 <header>
   <h1>My Urban Exploration</h1>
+  <p>By Michael Liu</p>
   <h3>
     <a href="#beijing">BEIJING</a> |
     <a href="#kyoto">KYOTO</a> |
@@ -93,6 +94,12 @@
     font-size: clamp(2.5rem, 6.5vw, 6.5rem);
     margin: 0;
   }
+  p{
+    color: rgb(53, 68, 76);
+    text-align: center;
+    font-size: clamp(1.0rem, 6.5vw, 0.5rem);
+    margin: 0;
+  }
 
   header h3 {
     color: rgb(53, 68, 76);
@@ -111,6 +118,15 @@
     letter-spacing: 30px;
     font-size: clamp(1rem, 2vw, 2rem);
   }
+
+  .trip-section h1{
+    font-family: Garamond, serif;
+    text-align: center;
+    letter-spacing: 30px;
+    font-size: clamp(1rem, 2vw, 2rem);
+  
+}
+
 
   /* SCROLL BARS */
   ::-webkit-scrollbar {

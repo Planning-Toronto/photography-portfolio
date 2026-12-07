@@ -1,9 +1,13 @@
 <script>
   import "../../lib/style.css";
+  import Panels from "../Panels.svelte";
 </script>
+
+
 
 <main>
 <h1>BEIJING</h1>
+<Panels />
 <div id="Beijing" class="row">
     <div class="column">
       <img src="https://live.staticflickr.com/65535/55692602005_1ea7ef87c7_b.jpg" alt="DSC_3226"/>
@@ -55,5 +59,6 @@ main{
   background-color: rgb(167, 39, 36); 
   color: rgb(232,239,238);
 }
+
 
 </style>

@@ -1,9 +1,11 @@
 <script>
   import "../../lib/style.css";
+  import Panels from "../Panels.svelte";
 </script>
 
 <main>
 <h1>HONG KONG</h1>
+<Panels />
 <div id="HongKong" class="row">
     <div class="column">
       <img src="https://live.staticflickr.com/65535/55691521487_0f569f9ebe_b.jpg" alt="DSC_5944"/>
@@ -16,7 +18,8 @@
       <img src="https://live.staticflickr.com/65535/55694324050_f7e3f473d5_b.jpg" alt="DSC_5780"/>
       
       <img src="https://live.staticflickr.com/65535/55694092674_3d2e42bb4d_b.jpg" alt="DSC_5916"/>
-
+      
+<img src="https://live.staticflickr.com/65535/55694092959_17655b0a99_b.jpg" alt="DSC_5971"/>
       
     </div>
     <div class="column">
@@ -40,6 +43,7 @@
       <img src="https://live.staticflickr.com/65535/55692519896_22929722dc_b.jpg" alt="DSC_5416"/>
       <img src="https://live.staticflickr.com/65535/55692699429_4f54b2e1a9_b.jpg" alt="DSC_5151_01"/> 
       <img src="https://live.staticflickr.com/65535/55692925515_042f33caef_b.jpg" alt="DSC_4981"/>
+      <img src="https://live.staticflickr.com/65535/55691521502_2a744ebeb5_b.jpg" alt="DSC_5948"/>
       <img src="https://live.staticflickr.com/65535/55692636253_05498b7071_b.jpg" alt="DSC_5840"/>
     </div>
   </div>
@@ -50,4 +54,5 @@ main{
   background-color: rgb(42,45,44); 
   color: rgb(232,239,238);
 }
+
 </style>

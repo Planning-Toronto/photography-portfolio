@@ -1,9 +1,11 @@
 <script>
   import "../../lib/style.css";
+  import Panels from "../Panels.svelte";
 </script>
 
 <main>
 <h1>KYOTO</h1>
+<Panels />
 <div id="Kyoto" class="row">
     <div class="column">
       <img src="https://live.staticflickr.com/65535/55691192262_ed00d39623_b.jpg" alt="DSC_1127"/>
@@ -59,4 +61,5 @@ main{
   background-color: rgb(46, 10, 25); 
   color: rgb(232,239,238);
 }
+
 </style>
