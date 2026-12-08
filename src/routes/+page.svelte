@@ -8,23 +8,34 @@
   import HoChiMinh from "./places/Ho Chi Minh.svelte";
   import HongKong from "./places/Hong Kong.svelte";
   import Macau from "./places/Macau.svelte";
+  import Vancouver from "./places/Vancouver.svelte"
+  import Toronto from "./places/Toronto.svelte"
+  import Panels from "./Panels.svelte"
 </script>
 
 <header>
   <h1>My Urban Exploration</h1>
   <p>By Michael Liu</p>
   <h3>
+    <a href="#toronto">TORONTO</a> |
     <a href="#beijing">BEIJING</a> |
     <a href="#kyoto">KYOTO</a> |
     <a href="#taiwan">TAIWAN</a> |
     <a href="#hongkong">HONG KONG</a> |
+    <a href="#macau">MACAU</a>
     <a href="#hochiminh">HO CHI MINH</a> |
+    <a href="#vancouver">VANCOUVER</a>
     <a href="#barcelona">BARCELONA</a> |
     <a href="#lisbon">LISBON</a> |
-    <a href="#sanfrancisco">SAN FRANCISCO</a> |
-    <a href="#macau">MACAU</a>
+    <a href="#sanfrancisco">SAN FRANCISCO</a> 
+    
+  
   </h3>
 </header>
+
+<section id="toronto" class="trip-section">
+  <Toronto />
+</section>
 
 <section id="beijing" class="trip-section">
   <Beijing />
@@ -42,8 +53,16 @@
   <HongKong />
 </section>
 
+<section id="macau" class="trip-section">
+  <Macau />
+</section>
+
 <section id="hochiminh" class="trip-section">
   <HoChiMinh />
+</section>
+
+<section id="vancouver" class="trip-section">
+  <Vancouver />
 </section>
 
 <section id="barcelona" class="trip-section">
@@ -58,9 +77,7 @@
   <SanFrancisco />
 </section>
 
-<section id="macau" class="trip-section">
-  <Macau />
-</section>
+
 
 <style>
   :global(html) {
@@ -76,37 +93,34 @@
     background-color: rgb(206, 210, 209);
     overflow-x: hidden;
   }
-
   header {
-    color: rgb(53, 68, 76);
-    padding: 2vw;
     font-family: Garamond, serif;
-  }
-
-  a{
+    text-align: center;
+    margin: 0;
+    
     color: rgb(53, 68, 76);
-    font-family: Garamond, serif;
-  }
 
+  }
   header h1 {
-    color: rgb(53, 68, 76);
-    text-align: center;
+    padding: 20px 0 0 0; 
     font-size: clamp(2.5rem, 6.5vw, 6.5rem);
-    margin: 0;
   }
-  p{
-    color: rgb(53, 68, 76);
-    text-align: center;
-    font-size: clamp(1.0rem, 6.5vw, 0.5rem);
-    margin: 0;
+  
+  header p{
+    font-size: clamp(0.6rem, 5vw, 2rem);
   }
 
   header h3 {
-    color: rgb(53, 68, 76);
-    text-align: center;
+    padding: 30px;
     padding-top: 5px;
-    font-size: clamp(1.0rem, 6.5vw, 0.2rem);
-    margin: 0;
+    font-size: clamp(0.8rem, 3vw, 1.1rem);
+  }
+
+  header a {
+    padding: 0px;
+    text-align: center;
+    color: rgb(53, 68, 76);
+    font-size: clamp(0.8rem, 3vw, 1.1rem);
   }
 
   .trip-section {
@@ -118,15 +132,6 @@
     letter-spacing: 30px;
     font-size: clamp(1rem, 2vw, 2rem);
   }
-
-  .trip-section h1{
-    font-family: Garamond, serif;
-    text-align: center;
-    letter-spacing: 30px;
-    font-size: clamp(1rem, 2vw, 2rem);
-  
-}
-
 
   /* SCROLL BARS */
   ::-webkit-scrollbar {
@@ -146,4 +151,12 @@
   ::-webkit-scrollbar-thumb:hover {
     background: #41729f;
   }
+
+
+  @media (max-width: 768px) {
+  .trip-section {
+    letter-spacing: clamp(0rem, 2vw, 1.1rem);
+    font-size: clamp(1rem, 2vw, 2rem);
+  }
+}
 </style>

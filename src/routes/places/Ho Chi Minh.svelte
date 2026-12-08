@@ -11,12 +11,7 @@
       <img src="https://live.staticflickr.com/65535/55694487743_734e1782cb_b.jpg" alt="DSC_6890"/>
       <img src="https://live.staticflickr.com/65535/55694551224_590527b73e_b.jpg" alt="DSC_6871"/>
       <img src="https://live.staticflickr.com/65535/55694551214_eba680af89_b.jpg" alt="DSC_6864"/>
-      
-      
       <img src="https://live.staticflickr.com/65535/55694378501_f3c570dc49_b.jpg" alt="DSC_6703"/>
-      
-
-
     </div>
 
     <div class="column">

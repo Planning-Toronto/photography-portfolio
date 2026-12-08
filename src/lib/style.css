@@ -4,9 +4,8 @@ main{
   padding-bottom: 2vw;
   padding-top: 20px;
   text-align: center;
+  
 }
-
-
 
 .row {
   display: grid;
@@ -27,14 +26,8 @@ main{
   display: block;
 }
 
-
 .column img:last-child {
   flex-grow: 1;       /* Stretches the final image to fill remaining bottom space */
   object-fit: cover;  /* Crops slightly instead of distorting aspect ratio */
 }
 
-@media (max-width: 768px) {
-  .row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}

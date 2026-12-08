@@ -12,9 +12,7 @@
 
     </div>
     <div class="column">
-
       <img src="https://live.staticflickr.com/65535/55692598600_ff97a65776_b.jpg" alt="DSC_1293"/>
-
 
     </div>
     <div class="column">

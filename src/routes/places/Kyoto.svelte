@@ -20,8 +20,6 @@
       <img src="https://live.staticflickr.com/65535/55692598205_1cd382ab6b_b.jpg" alt="DSC_0631"/>
       <img src="https://live.staticflickr.com/65535/55693760916_588a02006f_b.jpg" alt="Untitled"/>
       <img src="https://live.staticflickr.com/65535/55693932894_f5391c6baa_b.jpg" alt="Untitled"/>
-      
-
     </div>
 
     <div class="column">
