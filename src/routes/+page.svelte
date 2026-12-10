@@ -10,6 +10,7 @@
   import Macau from "./places/Macau.svelte";
   import Vancouver from "./places/Vancouver.svelte"
   import Toronto from "./places/Toronto.svelte"
+  import Montreal from "./places/Montreal.svelte"
   import Panels from "./Panels.svelte"
 </script>
 
@@ -22,11 +23,12 @@
     <a href="#kyoto">KYOTO</a> |
     <a href="#taiwan">TAIWAN</a> |
     <a href="#hongkong">HONG KONG</a> |
-    <a href="#macau">MACAU</a>
+    <a href="#macau">MACAU</a> |
     <a href="#hochiminh">HO CHI MINH</a> |
-    <a href="#vancouver">VANCOUVER</a>
+    <a href="#vancouver">VANCOUVER</a> |
     <a href="#barcelona">BARCELONA</a> |
     <a href="#lisbon">LISBON</a> |
+    <a href="#montreal">MONTREAL</a> |
     <a href="#sanfrancisco">SAN FRANCISCO</a> 
     
   
@@ -73,6 +75,9 @@
   <Lisbon />
 </section>
 
+<section id="montreal" class="trip-section">
+  <Montreal />
+</section>
 <section id="sanfrancisco" class="trip-section">
   <SanFrancisco />
 </section>

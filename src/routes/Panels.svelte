@@ -9,6 +9,7 @@
     <a href="#vancouver">Vancouver</a> |
     <a href="#barcelona">Barcelona</a> |
     <a href="#lisbon">Lisbon</a> |
+    <a href="#montreal">Montreal</a> |
     <a href="#sanfrancisco">San Francisco</a> 
     
   </h3>
